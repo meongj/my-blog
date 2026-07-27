@@ -1,23 +1,17 @@
 {
-  "name": "dreary-dwarf",
-  "type": "module",
-  "version": "0.0.1",
+  "name": "my-blog",
+  "private": true,
+  "packageManager": "pnpm@10.27.0",
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview",
-    "astro": "astro"
-  },
-  "dependencies": {
-    "@astrojs/markdown-remark": "^6.3.2",
-    "@astrojs/sitemap": "^3.4.1",
-    "astro": "^5.11.0",
-    "prismjs": "^1.30.0",
-    "remark-admonitions": "^1.2.1",
-    "remark-gfm": "^4.0.1"
+    "dev": "turbo --ui=tui dev --filter=blog --filter=admin",
+    "dev:stream": "turbo --ui=stream dev --filter=blog --filter=admin",
+    "build": "turbo build",
+    "dev:blog": "pnpm --filter blog dev",
+    "dev:admin": "pnpm --filter admin dev",
+    "build:blog": "pnpm --filter blog build",
+    "build:admin": "pnpm --filter admin build"
   },
   "devDependencies": {
-    "prettier": "^3.6.2",
-    "prettier-plugin-astro": "^0.14.1"
+    "turbo": "^2.5.6"
   }
 }

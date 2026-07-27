@@ -11,6 +11,7 @@ export const posts = defineCollection({
     category: z.string(),
     image: z.string(),
     slug: z.string(),
+    tags: z.array(z.string()).optional(),
   }),
 });
 
