@@ -6,12 +6,20 @@
     "dev": "turbo --ui=tui dev --filter=blog --filter=admin",
     "dev:stream": "turbo --ui=stream dev --filter=blog --filter=admin",
     "build": "turbo build",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "format": "prettier . --write",
+    "format:check": "prettier . --check",
     "dev:blog": "pnpm --filter blog dev",
     "dev:admin": "pnpm --filter admin dev",
     "build:blog": "pnpm --filter blog build",
     "build:admin": "pnpm --filter admin build"
   },
   "devDependencies": {
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.9.6",
+    "prettier-plugin-astro": "^0.14.1",
+    "prettier-plugin-tailwindcss": "^0.8.1",
     "turbo": "^2.5.6"
   }
 }
