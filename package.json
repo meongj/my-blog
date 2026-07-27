@@ -6,6 +6,7 @@
     "dev": "turbo --ui=tui dev --filter=blog --filter=admin",
     "dev:stream": "turbo --ui=stream dev --filter=blog --filter=admin",
     "build": "turbo build",
+    "check": "turbo lint typecheck",
     "lint": "turbo lint",
     "typecheck": "turbo typecheck",
     "format": "prettier . --write",
